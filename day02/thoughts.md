@@ -1,0 +1,1 @@
+Well, that's a bit more of a thinker. I was planning something a bit more dynamic for the second part (hence splitting the distance calculations out into a method) but in the end I figured it was easier to hardcode the order for the re-arrangement given there are only 6 valid values. 
