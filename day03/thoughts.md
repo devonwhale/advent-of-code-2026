@@ -1,0 +1,1 @@
+Proper thinker today. My part 2 solution is the opposite of optimised. I was running out of time before work so quickly threw together something to brute force it and left it running, which had finished by lunchtime. Once again proving that no important systems should be powered by my code that's written before 8am with the intention of being run once to get an answer
