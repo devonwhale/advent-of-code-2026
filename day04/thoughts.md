@@ -1,0 +1,1 @@
+I think I was being a bit naive this morning, writing a brute force solution for part 1. I was initially tempted to try and get some caching in there for part 2 but when I actually sat down and thought about it it made much more sense to write something that didn't get ^6 times more complex for each iteration.
