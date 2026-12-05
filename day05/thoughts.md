@@ -1,0 +1,1 @@
+That is definitely my favourite one so far. I'm a sucker for anything that's parse some instructions and then do those instructions. I had guessed at a different second half, where we'd just be looking for longer combinations, so some of the assumptions I'd made in anticpation of that weren't right, but I'm happy with what I've come up with for the second half.
