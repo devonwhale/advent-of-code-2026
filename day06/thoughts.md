@@ -1,0 +1,1 @@
+A real thinker today. I've got a few ideas but haven't have a chance to implement them. I'm also wondering if it's easier to dump it into a spreadsheet and work out what the translation is that way. Definitly something I'll revisit if I get a chance as it's a really fun problem
