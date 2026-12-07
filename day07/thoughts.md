@@ -1,0 +1,1 @@
+Another fun one today. I can see the most of a solution to part 2 but I'm getting tight on time so going to have to leave the equations for when I've got a bit more free time
