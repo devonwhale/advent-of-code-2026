@@ -1,0 +1,1 @@
+Nice simple part one, theoreticaly simple part two but I don't have enough memory to do it the obvious way. I'm short on time so another one I'll have to come back to if I get some more time
