@@ -1,0 +1,1 @@
+Nothing like writing A* at this time of the morning. I'm tempted to try modifying it to solve part 2, but wonder if there's a less complex way to solve it
